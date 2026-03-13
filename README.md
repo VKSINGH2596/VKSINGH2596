@@ -45,7 +45,7 @@ I believe in the power of continuous learning and knowledge sharing. My approach
 </p>
 
 <p align="center">
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=vk-singh-thg&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="vk-singh-thg's streak" />
+<img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=VKSINGH2596&theme=github-dark-blue&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="VKSINGH2596's streak" />
 </p>
 
 ---
